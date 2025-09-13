@@ -1,0 +1,79 @@
+PRASANNA KUMAR SIDDIREDDY, Ph.D.
+psiddire@gmail.com | (805) 259-5686
+
+PROFESSIONAL SUMMARY
+
+Experienced Staff Engineer and Manager with 2+ years developing compilers and emulation platforms at Qualcomm. PhD in Particle Physics with 6+ years of research experience in firmware development, data acquisition systems, and signal processing. Proven expertise in C++, Python, VHDL, Verilog, and FPGA development with demonstrated ability to optimize performance, reduce system downtime, and lead cross-functional technical teams.
+
+CORE COMPETENCIES
+
+Technical Leadership | Compiler Development | Firmware Engineering | Performance Optimization
+FPGA Development | Signal Processing | Data Analysis | Machine Learning | CI/CD Pipeline Management
+
+TECHNICAL PROFICIENCIES
+
+Programming: C++, Python, VHDL, Verilog, JavaScript, MATLAB
+Development Tools: Vivado, Vivado HLS, Git, ROOT, HTCondor, Jupyter Notebook
+Hardware: Xilinx FPGAs, SERDES, SPI, I2C, UART, JTAG, Gigabit Transceivers
+Frameworks: Scientific Linux, Anaconda, Neural Networks, Boosted Decision Trees
+
+PROFESSIONAL EXPERIENCE
+
+STAFF ENGINEER / MANAGER                                                    September 2022 - Present
+Qualcomm | San Diego, CA
+
+• Lead development and maintenance of compiler for emulation platform serving multiple internal teams
+• Designed and implemented debugging environment with runtime signal capture and waveform generation
+• Successfully integrated SCE-MI interface enabling seamless SystemVerilog-C interaction, supporting user migration
+• Optimized compiler performance through advanced C++ techniques, reducing build times and CI/CD delays
+• Developed custom static timing analysis methods improving accuracy of timing reports for critical systems
+• Implemented pre-compiled headers and link-time optimization resulting in measurable performance gains
+• Created extensible signal probing framework with MGT-based external storage integration
+
+POSTDOCTORAL RESEARCHER                                                      April 2021 - September 2022
+University of California Santa Barbara | Santa Barbara, CA
+
+• Established stable optical communication protocols for CMS experiment data acquisition upgrade
+• Developed firmware solutions for control and readout systems handling increased data throughput
+• Created comprehensive analysis strategy for rare Higgs boson decay detection (H→Zγ)
+• Collaborated with international research teams on next-generation particle detection systems
+
+RESEARCH ASSISTANT                                                           June 2017 - September 2019
+European Nuclear Research Organization (CERN) | Geneva, Switzerland
+
+• Engineered firmware for low-latency signal triggering algorithms identifying energy deposits above threshold
+• Designed and implemented monitoring system for electronic boards, reducing data loss from 0.57% to 0.30%
+• Developed auto-recovery procedures for single-event upset scenarios, improving system reliability
+• Collaborated on high-frequency data acquisition systems with 25 Hz sampling capabilities
+
+EDUCATION
+
+DOCTOR OF PHILOSOPHY IN PARTICLE PHYSICS                                     2015 - 2021
+University of Notre Dame | Notre Dame, IN
+• GPA: 3.833/4.0 | Research Advisor: Prof. Colin Jessop
+• Dissertation: Advanced statistical analysis of Higgs boson decay patterns resulting in stringent branching fraction limits
+
+BACHELOR OF TECHNOLOGY IN ENGINEERING PHYSICS                               2011 - 2015
+Indian Institute of Technology Bombay | Mumbai, India
+• Cumulative Point Index: 8.08/10.0
+
+SELECTED PUBLICATIONS & RESEARCH
+
+• "Search for lepton-flavor violating decays of the Higgs boson" - Physical Review D, 2021
+• "CMS ECAL Trigger and DAQ system: electronics auto-recovery and monitoring" - arXiv:1806.09136, 2018
+• "Search for lepton flavor violating decays of the Higgs boson with CMS" - PoS Conference Proceedings, 2019
+
+PROFESSIONAL PRESENTATIONS
+
+• "Lepton flavor violating Higgs boson decays" - University of Wisconsin Madison, 2020
+• "Search for LFV, rare, and invisible Higgs boson decays" - Higgs 2020 Conference, Stony Brooks, 2020
+• "Young Scientist Forum" - Higgs Hunting 2021, Paris, France, 2021
+
+HONORS & ACHIEVEMENTS
+
+• National Science Foundation Research Grant Recipient
+• German Academic Exchange Service Research Fellowship
+• IIT Bombay Merit-cum-Means Scholarship
+• All India Rank 565 - IIT Joint Entrance Examination
+• Kishore Vaigyanik Protsahan Yojana Fellowship Qualification
+• National Standard Examination Certificates in Physics and Chemistry

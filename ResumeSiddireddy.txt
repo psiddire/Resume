@@ -1,0 +1,57 @@
+PRASANNA KUMAR SIDDIREDDY, Ph.D.
+psiddire@alumni.nd.edu
+(805) 259-5686
+
+PROFESSIONAL SUMMARY
+Staff Engineer and Manager with 3+ years developing compilers and emulation platforms at Qualcomm. PhD in Particle Physics with 6+ years of research experience in firmware development, data acquisition systems, and signal processing. Expertise in C++, Python, VHDL, Verilog, and FPGA development with proven ability to optimize performance and lead technical teams.
+
+TECHNICAL SKILLS
+Programming Languages: C++, Python, Verilog, SystemVerilog, TCL, JavaScript, Kotlin
+Development Tools: Vivado, HLS, Vitis, Git, ROOT, Android Studio
+Hardware: Xilinx FPGAs, SERDES, Gigabit Transceivers, Optical Communication
+Specialties: Compiler Development, Machine Learning, Neural Networks, Signal Processing
+
+PROFESSIONAL EXPERIENCE
+
+STAFF ENGINEER / MANAGER
+Qualcomm, San Diego, CA
+September 2022 - Present
+- Lead development and maintenance of compiler for emulation platform serving multiple internal teams
+- Designed debugging environment with runtime signal capture and waveform generation capabilities
+- Integrated SCE-MI interface enabling seamless SystemVerilog-C interaction, supporting user migration
+- Optimized compiler performance through advanced C++ techniques, reducing build times and CI/CD delays
+- Developed custom static timing analysis methods improving accuracy of timing reports for critical systems
+
+POSTDOCTORAL RESEARCHER
+University of California Santa Barbara, Santa Barbara, CA
+April 2021 - September 2022
+- Established stable optical communication protocols for CMS experiment data acquisition upgrade
+- Developed firmware solutions for control and readout systems handling increased data throughput
+- Created analysis strategy for rare Higgs boson decay detection and collaborated with international teams
+
+RESEARCH ASSISTANT
+European Nuclear Research Organization (CERN), Geneva, Switzerland
+June 2017 - September 2019
+- Engineered firmware for low-latency signal triggering algorithms identifying energy deposits above threshold
+- Implemented monitoring system for electronic boards, reducing data loss from 0.57% to 0.30%
+- Developed auto-recovery procedures for single-event upset scenarios, improving system reliability
+
+EDUCATION
+
+DOCTOR OF PHILOSOPHY IN PARTICLE PHYSICS
+University of Notre Dame, Notre Dame, IN
+2015 - 2021
+GPA: 3.833/4.0
+Dissertation: Search for Lepton Flavor Violating Decays of the Higgs Boson to a Muon and a Tau Lepton or to an Electron and a Tau Lepton
+
+BACHELOR OF TECHNOLOGY IN ENGINEERING PHYSICS
+Indian Institute of Technology Bombay, Mumbai, India
+2011 - 2015
+CPI: 8.08/10.0
+
+SELECTED PUBLICATIONS AND ACHIEVEMENTS
+- "Search for lepton-flavor violating decays of the Higgs boson" - Physical Review D, 2021
+- "CMS ECAL Trigger and DAQ system: electronics auto-recovery and monitoring" - arXiv:1806.09136, 2018
+- National Science Foundation Research Grant Recipient
+- German Academic Exchange Service Research Fellowship
+- All India Rank 565 - IIT Joint Entrance Examination

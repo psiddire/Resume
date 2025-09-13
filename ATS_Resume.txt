@@ -1,0 +1,65 @@
+PRASANNA KUMAR SIDDIREDDY, Ph.D.
+Email: psiddire@gmail.com | Phone: (805) 259-5686
+DOB: July 23, 1993
+
+PROFESSIONAL SUMMARY
+Staff Engineer and Manager with 2+ years of experience developing compilers and emulation platforms at Qualcomm. PhD in Particle Physics with 6+ years of research experience in firmware development, data acquisition systems, and signal processing. Expertise in C++, Python, VHDL, Verilog, and FPGA development with proven track record of optimizing performance and reducing system downtime.
+
+TECHNICAL SKILLS
+• Programming Languages: C++, Python, VHDL, Verilog, JavaScript
+• Tools & Technologies: Vivado, Vivado High-Level Synthesis, ROOT, Git, MATLAB, HTCondor
+• Frameworks: Scientific Linux, Jupyter Notebook, Anaconda
+• Hardware: Xilinx FPGAs, SERDES, SPI, I2C, UART, JTAG, Gigabit Transceivers
+• Specialties: Compiler Development, Machine Learning, Data Analysis, Neural Networks, Boosted Decision Trees, Static Timing Analysis, Firmware Development
+
+PROFESSIONAL EXPERIENCE
+
+Staff Engineer / Manager | Qualcomm | San Diego, CA | September 2022 - Present
+• Develop and maintain compiler for emulation platform, enabling efficient hardware simulation
+• Built comprehensive debugging environment with runtime signal capture and waveform generation capabilities
+• Integrated SCE-MI (Standard Co-Emulation Modeling Interface) into compiler, enabling seamless SystemVerilog and C interaction
+• Optimized compiler performance using advanced C++ and Python techniques, reducing runtime and addressing CI/CD pipeline delays
+• Implemented pre-compiled headers, link-time optimization, and dynamic/static linking for performance enhancement
+• Developed custom static timing analysis methods for accurate timing reports
+• Explored power estimation frameworks and created extensible signal probing capabilities
+• Integrated MGT-based external data storage solutions
+
+Postdoctoral Researcher | University of California Santa Barbara | Santa Barbara, CA | April 2021 - September 2022
+• Established stable optical communication systems for data acquisition in CMS experiment upgrade
+• Developed firmware for control and readout systems to handle increased data rates
+• Created analysis strategy for rare Higgs boson decay detection (H→Zγ) using advanced statistical methods
+
+Research Assistant | European Nuclear Research Organization (CERN) | Geneva, Switzerland | June 2017 - September 2019
+• Developed firmware for low-latency signal triggering algorithm identifying energy deposits above threshold
+• Built monitoring system for electronic boards reducing data loss from 0.57% to 0.30%
+• Implemented auto-recovery procedure for single-event upset, improving system reliability
+• Collaborated on high-frequency data acquisition systems operating at 25 Hz sampling rates
+
+EDUCATION
+
+Ph.D. in Particle Physics | University of Notre Dame | Notre Dame, IN | August 2015 - January 2021
+• Research Advisor: Prof. Colin Jessop
+• GPA: 3.833/4.0
+• Dissertation: "Search for lepton flavor violating decays of the Higgs boson"
+• Developed advanced data analysis techniques resulting in stringent limits on Higgs boson branching fractions
+
+B.Tech in Engineering Physics | Indian Institute of Technology Bombay | Mumbai, India | July 2011 - April 2015
+• Cumulative Point Index: 8.08/10.0
+
+SELECTED PUBLICATIONS
+• "Search for lepton-flavor violating decays of the Higgs boson in the μτ and eτ final states" - Physical Review D (2021)
+• "The CMS ECAL Trigger and DAQ system: electronics auto-recovery and monitoring" - arXiv:1806.09136 (2018)
+• "Search for lepton flavor violating decays of the Higgs boson with CMS" - PoS (EPS-HEP2019) 371 (2019)
+
+CONFERENCE PRESENTATIONS
+• "Lepton flavor violating Higgs boson decays" - NPAC Forum, University of Wisconsin Madison (2020)
+• "Search for LFV, rare, and invisible Higgs boson decays" - Higgs 2020, Stony Brooks (2020)
+• "Young Scientist Forum - Search for lepton flavor violating decays" - Higgs Hunting 2021, Paris (2021)
+
+ACHIEVEMENTS & AWARDS
+• National Science Foundation funded research with the CMS detector
+• Research fellowship by the German Academic Exchange Service at Siegen University
+• Merit-cum-Means scholarship from Indian Institute of Technology Bombay
+• All India Rank 565 in IIT Joint Entrance Examination
+• Qualified for Kishore Vaigyanik Protsahan Yojana fellowship
+• Certificate of merit from National Standard Examination in Physics and Chemistry
